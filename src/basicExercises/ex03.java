@@ -4,7 +4,7 @@ import java.util.Locale;
 import java.util.Scanner;
 //receber um número, e realizar todas as 4 operações de 1 a 10. ex 1+1 1x1 1/1 1-1
 
-public class ex3 {
+public class ex03 {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
